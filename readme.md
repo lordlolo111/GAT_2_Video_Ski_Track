@@ -1,6 +1,6 @@
 # Ski Trajectory Analysis with MovingPandas
 
-A short tutorial walking through how to load a GPX workout route, clean GPS outliers, compute movement metrics (distance, duration, speed, and stops), and plot the path colored by speed over a satellite basemap.
+This is a  short tutorial walking through how to load a GPX workout route, clean GPS outliers, compute movement metrics (distance, duration, speed, and stops), and plot the path colored by speed over a satellite basemap. It was made for the course GIS analysis techniques 2 at the University of Graz.
 
 ## Tutorial Overview
 
